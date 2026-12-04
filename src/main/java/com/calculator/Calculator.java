@@ -1,6 +1,8 @@
 
 package com.calculator;
 
+// Updated to test automatic Jenkins CI triggering
+
 public class Calculator {
 
     public int add(int a, int b) {
